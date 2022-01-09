@@ -16,7 +16,7 @@
 |10|How long will the machine be working|1.5 hours| Constraint|
 |11|Do you need a indication of how much dirt is collected ?|Yes, percentage indictor would be nice| Function|
 |12|Capacity of the machine to hold the dirt ?| 200 grams | Constraint |
-|13|What should be the maximum weight of model?|
+|13|What should be the maximum weight of model?|2.5 kg|Constraint|
 |14|Which type of separator do u want ?| Sand separator| Function|
 |15|Do you want the product already assembled when delivered ?| Sure| Function|
 |16|Once charged fully how long do you want it running ?|4hours|Constraint|
@@ -31,12 +31,22 @@
 |     1.      |   The model should be portable |
 |     2.      |   The model should be child safe |
 |     3.      |   The model should be Semi-automatic |
-|     4.      |   The model should be child safe|
-|     5.      |   The model should be commercial use |
-|     6.      |   The model should be electronic|
-|     7.      |   The model should work for 1.5hours|
-|     8.      |   The model should hold 200grams of dirt |
+|     4.      |   The model should be commercial use |
+|     5.      |   The model should be electronic|
 
 
+| Table 3: Constraints |
+|---|
+
+|Sl NO.| CONSTRAINTS |
+|---|---|
+|1|The model should cost less than 3000 rupees
+|2|The model should be of a size 2ft*2ft*2ft
+|3|The model should work for 1.5hours
+|4|The model should weigh less than 2.5 kg
+|5|The model should hold 200grams of dirt
+|6|The model should be completed in 60days
+|7|The model should be a mechatronic model
+|8|The model should run 4 hours once charged
 
 
