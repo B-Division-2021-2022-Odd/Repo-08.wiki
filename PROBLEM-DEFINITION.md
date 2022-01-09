@@ -1,4 +1,3 @@
-# QUESTION AND ANSWER   
 |Table 1: Questions and Answers|
 |-----------------------------| 
 
@@ -34,8 +33,7 @@
 |     4.      |   The model should be commercial use |
 |     5.      |   The model should be electronic|
 
-
-| Table 3: Constraints |
+| Table 3: Constraints identified|
 |---|
 
 |Sl NO.| CONSTRAINTS |
@@ -49,4 +47,12 @@
 |7|The model should be a mechatronic model
 |8|The model should run 4 hours once charged
 
+|Table 4: Functions identified|
+|---|
+
+|Sl NO.| FUNCTIONS |
+|---|---|
+|1|The model should seperate sand from stone|
+|2|The model should indicate how much percentage of dirt has been filled based on its storage capacity|
+|3|The model should be assembled when delivered|
 
