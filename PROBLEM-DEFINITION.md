@@ -16,16 +16,18 @@
 |10|Should the model be mechatronic model?|Yes|constraint|
 |11|How long will the machine be working|1.5 hrs|constraint|
 |12|Should the device be shiny/ luminous?|Yes,it can be either|objective|
+|13
 
+| Table 2: Objectives identified  |
+|  ----------                     |
 
-# 1.2 OBJECTIVE
-|Sl NO.|Objectives|
-|---|---|
-|1|Should be portable |
-|2| |
-|3| |
-|4| |
-
+|   Sl.No       |    OBJECTIVES
+|   ------      |   ---------
+|     1.        |   The model should be portable
+|     2.        |   The model should be child safe
+|     3.        |   The model should be automatic/manual
+|     4.        |   The model can be shiny/luminous
+|     5.        |   The model should be user-friendly
 
 
 
