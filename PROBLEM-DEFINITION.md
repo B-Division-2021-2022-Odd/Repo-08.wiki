@@ -10,30 +10,33 @@
 |4|What should be Deadline for completing the model?|60 days| Constraint|
 |5|Automatic or Semi automatic| Semi-Automatic| objective|
 |6|Should the project be child safe |Yes |objective|
-|7|Commercial use or domestic use ?| commercial use| |
-|8|Electrical or Electronic ?|Electronic|objective|
-|9|What would be the Main Benefit of the model?|to clean the dirt |function|
-|10|Should the model be mechatronic model?|Yes| Constraint|
-|11|How long will the machine be working|1.5 hours| Constraint|
-|12|Do you need a indication of how much dirt is collected ?|Yes,percentage indictor would be nice| Function|
-|13|Capacity of the machine to hold the dirt ?| 200 grams | Constraint |
-|14|What should be the maximum weight of model?|
-|15|Which type of seperator do u want ?| Sand seperator|Function|
-|16|Do you want the product already assembled when delivered ?| Sure| Function|
-|17|Once charged fully how long do you want it running ?|4hours|Constraint|
+|7|Commercial use or domestic use ?| commercial use| Objective |
+|8|Electrical or Electronic ?|Electronic| Objective|
+|9|Should the model be mechatronic model?|Yes| Constraint|
+|10|How long will the machine be working|1.5 hours| Constraint|
+|11|Do you need a indication of how much dirt is collected ?|Yes, percentage indictor would be nice| Function|
+|12|Capacity of the machine to hold the dirt ?| 200 grams | Constraint |
+|13|What should be the maximum weight of model?|
+|14|Which type of separator do u want ?| Sand separator| Function|
+|15|Do you want the product already assembled when delivered ?| Sure| Function|
+|16|Once charged fully how long do you want it running ?|4hours|Constraint|
 
 
 
 | Table 2: Objectives identified  |
 |  ----------                     |
 
-|   Sl.No       |    OBJECTIVES |
-|   ------      |   --------- |
-|     1.        |   The model should be portable |
-|     2.        |   The model should be child safe |
-|     3.        |   The model should be automatic/manual |
-|     4.        |   The model can be shiny/luminous |
-|     5.        |   The model should be user-friendly |
+|   Sl No.    |    OBJECTIVES |
+|   ------    |   --------- |
+|     1.      |   The model should be portable |
+|     2.      |   The model should be child safe |
+|     3.      |   The model should be Semi-automatic |
+|     4.      |   The model should be child safe|
+|     5.      |   The model should be commercial use |
+|     6.      |   The model should be electronic|
+|     7.      |   The model should work for 1.5hours|
+|     8.      |   The model should hold 200grams of dirt |
+
 
 
 
